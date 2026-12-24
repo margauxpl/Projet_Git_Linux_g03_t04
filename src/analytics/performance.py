@@ -2,7 +2,7 @@ import pandas as pd
 
 
 def retourJournaliers(prices: pd.DataFrame) -> pd.DataFrame:
-    """rendement enttre deux dates à la suite."""
+    """rendement entre deux dates à la suite."""
     return prices.pct_change().dropna()
 
 
