@@ -1,5 +1,5 @@
-dash
-yfinance
-pandas
-pytest
-ruff
+dash==4.5.2
+yfinance==1.9.0
+pandas==3.1.2
+pytest==9.2.0
+ruff==0.17.8
