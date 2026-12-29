@@ -25,11 +25,17 @@ Rendements, performance cumulée, écart à l'indice.
 Courbes en base 100, choix de la période, message d'erreur.
 
 ## Tâches
-Voir les Issues #1 à #5.
+| Partie | Développement | Revue et fusion |
+|---|---|---|
+| Cadrage et données | Manon | Margaux |
+| Analytics | Margaux | Henri (TonySsahr) |
+| Tests et CI | Henri (TonySsahr) | Emilien |
+| Dashboard | Emilien | Manon |
 
 ## Lancement et tests
-Tests : python -m pytest -q
-Lancement : à compléter avec le dashboard.
+For installation : `bash scripts/setup.sh`
+For running : `bash scripts/run.sh`, puis ouvrir http://127.0.0.1:8050
+For test : `python -m pytest -q`
 
 ## Risques et limites
 Yahoo Finance peut être indisponible. Pas de mise en ligne de l'application.
