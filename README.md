@@ -91,6 +91,6 @@ Ce script lance les mêmes contrôles que la CI : `ruff check .`,
 | Membre | Contribution principale |
 |---|---|
 | Manon | Cadrage et données |
-| Margaux | Analytics |
+| Margaux | Analytics, script de lancement |
 | Emilien | Dashboard |
 | Henri | Tests, CI, scripts et documentation |
