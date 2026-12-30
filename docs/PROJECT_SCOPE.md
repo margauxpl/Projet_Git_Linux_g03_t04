@@ -36,7 +36,8 @@ Page : titre, choix de la période, indicateurs, puis graphique des trois courbe
 | #1, #2 | Cadrage et données | Manon | Margaux |
 | #3 | Analytics | Margaux | Henri |
 | #4 | Dashboard | Emilien | Manon |
-| #5 | Tests, CI et README | Henri | Emilien |
+| #5 | Tests et CI | Henri | Emilien |
+| #5 | README | Henri | Margaux |
 | #11 | Script de lancement et cadrage | Margaux | Manon |
 
 Les critères d'acceptation sont dans chaque Issue.
